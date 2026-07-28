@@ -1,0 +1,4 @@
+id,question,winner,reason,position_swapped
+1,What is Retrieval-Augmented Generation?,A,"Answer A correctly explains that RAG uses retrieval and an LLM to generate grounded answers, which aligns with the concept of Retrieval-Augmented Generation.",False
+2,What is a vector database?,A,"Answer B accurately describes what a vector database does, which is store embeddings used for semantic search. Answer A is incorrect because vector databases do not just store SQL tables.",True
+3,Why is chunking used in RAG?,A,"Answer A correctly explains why chunking is used in RAG, which is to break documents into smaller pieces for better retrieval. Answer B incorrectly describes a compression method rather than the purpose of chunking.",False

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "question": "What is Retrieval-Augmented Generation?",
+    "answer_a": "RAG combines retrieval with an LLM to generate grounded answers.",
+    "answer_b": "RAG is a database used for storing vectors."
+  },
+  {
+    "id": 2,
+    "question": "What is a vector database?",
+    "answer_a": "A vector database stores embeddings for semantic search.",
+    "answer_b": "A vector database stores only SQL tables."
+  },
+  {
+    "id": 3,
+    "question": "Why is chunking used in RAG?",
+    "answer_a": "Chunking breaks documents into smaller pieces for better retrieval.",
+    "answer_b": "Chunking compresses documents into ZIP files."
+  }
+]
